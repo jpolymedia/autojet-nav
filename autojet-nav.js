@@ -267,6 +267,7 @@ const NAV = [
     // is not a link (noLink) and the Blog row carries that URL.
     label: 'Resources', type: 'dropdown', noLink: true, width: 280,
     items: [
+      { label: 'Catalogs', href: '/catalogs' },
       { label: 'Blog', href: '/resources' },
       { label: 'FAQ', href: '/faq' },
       { label: 'Technical Resources', href: '/technical-resources' }
@@ -368,6 +369,9 @@ button{font-family:inherit;border:0;background:none;padding:0;cursor:pointer}
 
 /* quick-search dropdown */
 .search-wrap{position:relative;display:inline-block;vertical-align:top}
+/* 2026-12-01: link to the Catalogs page, left of the search field (Quentin: easier access to the PDF catalogs). */
+.catlink{display:flex;align-items:center;gap:7px;flex:0 0 auto;height:36px;font-family:'Wix Madefor Text',sans-serif;font-weight:600;font-size:14px;color:#fff;text-decoration:none;white-space:nowrap}
+.catlink:hover{color:#4DA8F0}
 .search-dd{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;border:1px solid #E4E7EB;box-shadow:0 10px 18px -12px rgba(0,0,0,.2);z-index:20;display:none;overflow:hidden}
 .search-dd[data-open]{display:block}
 .srow{display:flex;align-items:center;gap:10px;padding:8px 12px;color:#333;border-bottom:1px solid #F1F3F5}
@@ -472,6 +476,7 @@ button{font-family:inherit;border:0;background:none;padding:0;cursor:pointer}
 :host([data-mobile]) .bar-top .burger{order:1}
 :host([data-mobile]) .bar-top .tools{order:2;flex:1 0 100%;gap:0}
 :host([data-mobile]) .bar-top .search-wrap{width:100%}
+:host([data-mobile]) .bar-top .catlink{display:none}
 :host([data-mobile]) .bar-top .field{width:100%;max-width:none;height:44px}
 :host([data-mobile]) .bar-btm{display:none}
 :host([data-mobile]) .logo{width:140px}
@@ -873,6 +878,7 @@ class AutojetNav extends HTMLElement {
         <div class="wrap">
           ${this._logo()}
           <div class="tools">
+            <a class="catlink" href="/catalogs">${ICON.docSmall}PDF Catalogs</a>
             <div class="search-wrap"><form class="field" data-bar-search>${ICON.searchGray}<input type="search" placeholder="Search by Part, OE, or Model" aria-label="Search by Part, OE, or Model"></form></div>
             <a class="quote" href="${esc(this.getAttribute('quote-href') || '#')}">Get Quote</a>
             <a class="util-tel-top" href="tel:${this._phone.replace(/\D/g, '')}">${esc(this._phone)}</a>
