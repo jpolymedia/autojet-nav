@@ -251,12 +251,31 @@ const NAV = [
   },
 
   {
-    label: 'Off-Road', href: '/off-road', type: 'dropdown', width: 280,
-    items: [
-      { label: 'Off-Road Catalog', href: 'https://f6ae10c3-cc7d-49f5-9cfb-e003058ae4c4.usrfiles.com/ugd/3978df_00c86f15b08f494e8daacf08277a36c4.pdf', pdf: true, bold: true },
-      // 2026-11-21: catalog pages index (17 printed pages as web pages), under the PDF.
-      { label: 'Off-Road Catalog Pages', href: '/catalog-pages/off-road' },
-      { label: 'Exhaust Gas Purifiers', href: '/exhaust-gas-purifiers' }
+    // 2026-12-01: Off-Road panel formatted like School Bus and Truck (was a three-row dropdown).
+    // Catalog column: complete PDF first, then the printed section headings, each to its first catalog page.
+    label: 'Off-Road', href: '/off-road', type: 'mega',
+    columns: [
+      {
+        heading: 'Catalog',
+        items: [
+          { label: 'Complete Off-Road Catalog (PDF)', href: 'https://f6ae10c3-cc7d-49f5-9cfb-e003058ae4c4.usrfiles.com/ugd/3978df_00c86f15b08f494e8daacf08277a36c4.pdf', bold: true, pdf: true },
+          { label: 'Caterpillar', href: '/catalog-pages/or-1' },
+          { label: 'Case and Dresser', href: '/catalog-pages/or-10' },
+          { label: 'GM and Hitachi', href: '/catalog-pages/or-11' },
+          { label: 'International and John Deere', href: '/catalog-pages/or-12' },
+          { label: 'John Deere', href: '/catalog-pages/or-13' },
+          { label: 'John Deere and Kobelco', href: '/catalog-pages/or-14' },
+          { label: 'Komatsu, Mitsubishi, Terex, and Volvo', href: '/catalog-pages/or-15' },
+          { label: 'Exhaust Gas Purifiers', href: '/catalog-pages/or-16' }
+        ]
+      },
+      {
+        heading: 'Products',
+        items: [
+          { label: 'Off-Road Parts', href: '/off-road' },
+          { label: 'Exhaust Gas Purifiers', href: '/exhaust-gas-purifiers' }
+        ]
+      }
     ]
   },
 
