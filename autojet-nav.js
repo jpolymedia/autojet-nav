@@ -452,17 +452,18 @@ button{font-family:inherit;border:0;background:none;padding:0;cursor:pointer}
 .tree{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;border-top:1px solid #EDEFF2}
 .trow{display:flex;align-items:center;justify-content:space-between;width:100%;height:52px;padding:0 clamp(20px, 6.25vw, 80px);border-bottom:1px solid #EDEFF2;font-weight:400;font-size:14px;color:#333;text-align:left;box-sizing:border-box}
 .trow .tname{display:flex;align-items:center;flex:1 1 auto;height:100%;color:inherit}
-.trow .tchev{display:flex;align-items:center;justify-content:center;width:36px;height:100%;margin-right:-10px;color:#5A6069;cursor:pointer}
+.trow .tchev{display:flex;align-items:center;justify-content:center;width:44px;height:100%;margin-right:-14px;color:#5A6069;cursor:pointer}
 .trow .tchev svg{transition:transform .12s ease}
 .trow:has([aria-expanded="true"]){background:#F4F6F8;color:#056EB7}
 .trow:has([aria-expanded="true"]) .tchev{color:#056EB7}
 .trow:has([aria-expanded="true"]) .tchev svg{transform:rotate(180deg)}
-.tsub{display:none;flex-direction:column;gap:8px;padding:14px clamp(20px, 6.25vw, 80px) 16px;border-bottom:1px solid #EDEFF2;box-sizing:border-box}
+.tsub{display:none;flex-direction:column;gap:0;padding:8px clamp(20px, 6.25vw, 80px) 10px;border-bottom:1px solid #EDEFF2;box-sizing:border-box}
 .tsub[data-open]{display:flex}
-.tlabel{font-weight:700;font-size:14px;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;color:#056EB7;margin:0 0 4px}
-.tsub .tlabel:not(:first-child){margin-top:6px}
-.tlink{display:flex;align-items:center;gap:9px;min-height:22px;line-height:1.35;font-size:14px;color:#333}
+.tlabel{font-weight:700;font-size:14px;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;color:#056EB7;margin:8px 0 2px}
+.tsub .tlabel:not(:first-child){margin-top:14px}
+.tlink{display:flex;align-items:center;gap:9px;min-height:44px;line-height:1.35;font-size:14px;color:#333}
 .tlink[data-bold]{font-weight:700}
+/* 2026-12-04: links inside an open group are 44px tall so they are easy to tap with a thumb. Was 22px with an 8px gap. */
 /* 2026-11-20: web-page rows in a catalogs group match the desktop menu, arrow in front, blue. */
 .tlink[data-out]{color:#056EB7;font-weight:600}
 .tlink svg{flex:0 0 auto}
