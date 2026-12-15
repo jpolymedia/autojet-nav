@@ -413,7 +413,7 @@ button{font-family:inherit;border:0;background:none;padding:0;cursor:pointer}
 .stag{flex:0 0 auto;font-weight:700;font-size:11px;line-height:15px;color:#056EB7;border:1px solid #056EB7;border-radius:3px;padding:0 6px}
 
 /* panels */
-.panel{position:absolute;left:0;right:0;top:calc(100% - 1px);background:#fff;box-shadow:0 10px 18px -12px rgba(0,0,0,.14);display:none;z-index:1}
+.panel{position:absolute;left:0;right:0;top:calc(100% - 4px);background:#fff;box-shadow:0 10px 18px -12px rgba(0,0,0,.14);display:none;z-index:1}
 .panel[data-open]{display:block}
 .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;width:100%;max-width:1600px;margin:0 auto;padding:34px clamp(24px, 6.25vw, 80px) 40px;box-sizing:border-box}
 .grid[data-cols="4"]{grid-template-columns:repeat(4,1fr);gap:32px}
