@@ -433,7 +433,7 @@ button{font-family:inherit;border:0;background:none;padding:0;cursor:pointer}
 .row svg{flex:0 0 auto}
 
 /* dropdown */
-.dd{position:absolute;top:calc(100% + 7px);left:0;background:#fff;box-shadow:0 10px 18px -12px rgba(0,0,0,.14);padding:18px 20px;display:none;z-index:1}
+.dd{position:absolute;top:calc(100% - 1px);left:0;background:#fff;box-shadow:0 10px 18px -12px rgba(0,0,0,.14);padding:18px 20px;display:none;z-index:1}
 .dd[data-open]{display:block}
 .dd .rows{gap:8px}
 
